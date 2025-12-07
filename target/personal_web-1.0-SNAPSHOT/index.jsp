@@ -1,0 +1,31 @@
+<%@ page contentType="text/html; charset=UTF-8" %>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>ATus Website</title>
+    <link rel="icon" type="image/jpeg" href="Logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/main.css"> 
+</head>
+<body>
+
+    <div class="sidebar">
+    <ul>
+        <li class="active"><a href="#" class="menu_link" data-page="home.jsp"><i class="fa-solid fa-house-user"></i> Home</a></li>
+        <li><a href="#" class="menu_link" data-page="info.jsp"><i class="fa-solid fa-user"></i> About me</a></li>
+        <li><a href="#" class="menu_link" data-page="exercises.jsp"><i class="fa-solid fa-book-open"></i> Exercises</a></li>
+        <li><a href="#" class="menu_link" data-page="contact.jsp"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+    </ul>
+    <div class="sidebar_footer">
+         © 2025 ATus Personal Website.
+    </div>
+    </div>
+
+    <div id="content" class="content">
+        </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
